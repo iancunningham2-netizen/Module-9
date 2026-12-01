@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Everything you ever wanted to know about my dog named Charley.">
+    <title>My Dog is Named Charley</title>
+    <!-- Link to the CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> 
+    <!--Header and Navigation-->
+    <header>
+        <h1>Charley is my dog</h1>
+        <nav aria-label="Main Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Meet Charley</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <!-- Link directly to the Facts section on index.html -->
+                <li><a href="index.html#facts">Jump to Facts</a></li>
+                <!--External link opening in a new tab-->
+                <li><a href="https://www.adoptapet.com" target="_blank" rel="noopener noreferrer">Visit Adopt-A-Pet</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main><!-- (Flexbox #2) -->
+    <section class="home-flex">
+      <!-- Left Column: Charley Photo -->
+      <div class="flex-column">
+        <img src="charley.jpg" alt="A photo of Charley, a black dog with long fur" class="scalable-img">
+        <p>
+          Charley has been a steady companion at home and on rides to Oregon. Whether he is
+          settling in for a quiet nap or greeting visitors, he brings an easygoing, loyal presence to every day.
+        </p>
+      </div>
+
+      <!-- Right Column: Charley Facts -->
+      <div class="flex-column">
+        <h2 id="facts">Facts about Charley</h2>
+        <ul>
+            <li>He's 80 pounds.</li>
+            <li>He was adopted from Adopt-A-Pet in Shelton, WA.</li>
+            <li>He's about <em>11</em> years old.</li>
+            <li>He's black and has long fur.</li>
+        </ul>
+      </div>
+    </section>
+    </main>
+    <footer>&copy; Copyright 2026 Ian Cunningham</footer>
+</body>
+
+</html>

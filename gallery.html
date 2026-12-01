@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Photo gallery of my dog Charley.">
+    <title>Gallery | My Dog is Named Charley</title>
+    <!-- Link to the CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header and Navigation -->
+    <header>
+        <h1>Charley is my dog</h1>
+        <nav aria-label="Main Navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Meet Charley</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <!-- Same-page placeholder link -->
+                <li><a href="index.html#facts">Jump to Facts</a></li>
+                <!-- External link opening in a new tab -->
+                <li><a href="https://www.adoptapet.com" target="_blank" rel="noopener noreferrer">Visit Adopt-A-Pet</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <h2 id="facts">Charley's Photo Gallery</h2>
+        <p>A few moments of Charley at home and on adventures.</p>
+
+<!-- CSS Grid Container -->
+ <div class="gallery-grid">
+
+        <figure class="gallery-item">
+            <img src="hello.JPEG" alt="Charley greeting the camera" class="scalable-img">
+            <figcaption>Charley greeting the camera</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <img src="car_ride.JPEG" alt="Charley riding in the back seat of the car" class="scalable-img">
+            <figcaption>Charley enjoying a car ride</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <img src="sleeping.JPEG" alt="Charley fast asleep" class="scalable-img">
+            <figcaption>Taking a well-deserved nap</figcaption> 
+        </figure>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>&copy; Copyright 2026 Ian Cunningham</footer>
+</body>
+
+</html>
